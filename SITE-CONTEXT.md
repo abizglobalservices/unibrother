@@ -35,3 +35,6 @@ Trackers removed: GTM, Google Analytics, Google Ads, Tencent captcha script.
 
 ## Rebrand round 2026-12-28
 Sardar ki ijazat par code/layout/animation same rakh kar naam, logo, rang (blue #2368b8, navy #0c2f63), text, contact (info@unibrothers.co.uk, Rose 1 Plaza I-8 Markaz Islamabad) aur products (12 featured brands, 89 catalog) Unibrothers Private Limited ke lagay, ?v=3. Reference naam/links sweep zero. Phone confirm nahi, purana hata diya.
+
+## Optimization round 2026-12-28 ?v=4
+Video AV1 11,254,313 bytes SSIM 0.987 PSNR 43.16dB, h264 fallback stream copy, images 112 optimize q88, duplicate CSS hata, fonts woff2, lazy loading, Products 320 overflow theek. Quality/layout/animation same.
