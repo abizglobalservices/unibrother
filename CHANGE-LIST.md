@@ -1,21 +1,15 @@
-# Change List, Round 3 Rebrand, Date 2026-12-28
+# Change List, Round 4 Optimization, Date 2026-12-28
 
 Site: unibrother, Unibrothers Private Limited
-Branch: changes/2026-12-28-rebrand, Sardar ki ijazat: code same rakho, sirf naam logo rang text aur products badal kar ?v=3 live karo.
-Scope lock: 10 pages ka naam/logo/rang/text/contact/products, reference naam aur links zero, stamp ?v=3. Code structure, layout, sections, animation timing same.
-Baseline: live ?v=2, animations Working 16/19, sweep LuxeCare 1784, luxecareglobal 1103, SKINEVER 68, SKINAVOR 81, Gooecloud 362, Framer 0.
+Branch: changes/2026-12-28-optimize
+Sardar ka hukm: website ko optimize karo specially video ko without losing quality.
+Scope lock: video encode, images recompress/resize, duplicate CSS, font woff2, lazy/priority attributes, Products 320 overflow 2px, stamp ?v=4. Code/layout/animation/text same, quality kharab nahi.
+Baseline: tracked total 61,472,355 bytes, video 21,136,178 bytes 1920x1080 30fps 65.92s muted autoplay hero, Home weight 30,287,699, Products weight 8,399,497, images 312 files 33,264,161 bytes, JS 2 bundles lagbhag 1MB each, CSS 2 identical 341,603 each.
 
 | No | Item | Purani value | Nayi value | Saboot | Haal |
 |----|------|--------------|------------|--------|------|
-| C01 | Naam titles meta headings footer forms | Reference brand | Unibrothers Private Limited | Sweep zero, titles check | Done |
-| C02 | Logo favicon | Reference logo | File wala Unibrothers logo | Screenshot, purana logo delete | Done |
-| C03 | Rang | Beige accent | Blue #2368b8 navy #0c2f63 | Screenshot | Done |
-| C04 | Reference sweep links contact social | Reference naam, domain, phone, email, address | Zero, email info@unibrothers.co.uk, Rose 1 Plaza I-8 Islamabad | Search gintee zero, external requests 0 | Done |
-| C05 | Products | Reference categories | 12 featured brands, 89 catalog products tasaveer ke saath | Products page cards gintee, broken images 0 | Done |
-| C06 | Pages text news video | Reference text | Unibrothers wording, stats 145/7/16/4 | Screenshot, text check | Done |
-| C07 | Contact forms | Reference contact | Unibrothers email/address, forms band | Contact page check | Done |
-| C08 | Animation responsive | Working 16/19 | Code same, dobara test | 10/10 pages err 0, overflow 0 siwaye products 320 par 2px | Done |
-| C09 | Stamp deploy | ?v=2 | ?v=3 live | Live 10/10 pages 200 | Done |
-
-Missing data: phone number file mein confirm nahi, purana hata diya, naya invent nahi kiya.
-Jaali change-check.yml workflow scope ki wajah se pending hai.
+| C01 | Video optimize | 21,136,178 bytes h264 baseline + mp3 audio | Same resolution/fps, visually lossless, no audio muted hai, faststart, poster | Size, SSIM/PSNR, live range | Pending |
+| C02 | Images optimize | 312 files 33,264,161 bytes | q88 same ratio, max width 1920, sirf chhoti file rakho | Gintee, broken 0 | Pending |
+| C03 | CSS/JS/fonts | Duplicate CSS, ttf/otf fonts | Ek CSS, woff2 fonts, gzip Pages par | Size, pages 200 | Pending |
+| C04 | Lazy/priority + 320 overflow | loading lazy 256, Products 320 2px | Below fold lazy, hero priority, overflow 0 koshish | Responsive check | Pending |
+| C05 | Stamp deploy | ?v=3 | ?v=4 live | Live 10/10 200, sweep zero | Pending |
