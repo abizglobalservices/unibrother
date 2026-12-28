@@ -1,3 +1,3 @@
 
-globalThis.env = { API: 'YXBpLmdvb2V5dW4uY29t', HTTPS: 'https' }
+globalThis.env = { API: 'bG9jYWxob3N0', HTTPS: 'https' }
 window.lighthouse = false

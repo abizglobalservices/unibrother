@@ -1,22 +1,21 @@
-# Change List, Round 2, Date 2026-12-28
+# Change List, Round 3 Rebrand, Date 2026-12-28
 
-Site: unibrother (LuxeCare front-end extract)
-Branch: main, Sardar ki hidayat par seedha main push. Jaali ki change-check.yml workflow scope ki wajah se abhi pending hai, dobara try nahi ki gayi.
-Scope lock, sirf ye files/sections badlenge: video/index.html poster reference 3 jagah, naya poster image, purana mp4 aur us ki manifest entry hatana, 10 pages par unified stamp ?v=1 se ?v=2, CHANGE-LIST.md, SITE-CONTEXT.md. Baqi kuch nahi badlega.
-Baseline: HEAD afb0433, tree saaf, live ?v=1, 10/10 pages 200. Video page poster toota tha, mp4 file img src mein thi. T3 local test docs/local-test.json mein hai.
+Site: unibrother, Unibrothers Private Limited
+Branch: changes/2026-12-28-rebrand, Sardar ki ijazat: code same rakho, sirf naam logo rang text aur products badal kar ?v=3 live karo.
+Scope lock: 10 pages ka naam/logo/rang/text/contact/products, reference naam aur links zero, stamp ?v=3. Code structure, layout, sections, animation timing same.
+Baseline: live ?v=2, animations Working 16/19, sweep LuxeCare 1784, luxecareglobal 1103, SKINEVER 68, SKINAVOR 81, Gooecloud 362, Framer 0.
 
-| No | Page/Section | Purani value | Nayi value | Saboot | Haal |
-|----|--------------|--------------|------------|--------|------|
-| C01 | Video, showroom introduction card poster | img src, CEList data image aur JSON-LD image teeno mein mp4 file | mp4 ke pehle frame se bani poster image showroom-introduction-poster.jpg, 720x1280, teeno jagah wahi | Live video page poster image 200, purani value search gintee 0 | Done |
-| C02 | Saari 10 pages, asset stamp | ?v=1, kul 30 | ?v=2, kul 30 | Live 10/10 pages ?v=2 par 200, ?v=1 search gintee 0 | Done |
+| No | Item | Purani value | Nayi value | Saboot | Haal |
+|----|------|--------------|------------|--------|------|
+| C01 | Naam titles meta headings footer forms | Reference brand | Unibrothers Private Limited | Sweep zero, titles check | Done |
+| C02 | Logo favicon | Reference logo | File wala Unibrothers logo | Screenshot, purana logo delete | Done |
+| C03 | Rang | Beige accent | Blue #2368b8 navy #0c2f63 | Screenshot | Done |
+| C04 | Reference sweep links contact social | Reference naam, domain, phone, email, address | Zero, email info@unibrothers.co.uk, Rose 1 Plaza I-8 Islamabad | Search gintee zero, external requests 0 | Done |
+| C05 | Products | Reference categories | 12 featured brands, 89 catalog products tasaveer ke saath | Products page cards gintee, broken images 0 | Done |
+| C06 | Pages text news video | Reference text | Unibrothers wording, stats 145/7/16/4 | Screenshot, text check | Done |
+| C07 | Contact forms | Reference contact | Unibrothers email/address, forms band | Contact page check | Done |
+| C08 | Animation responsive | Working 16/19 | Code same, dobara test | 10/10 pages err 0, overflow 0 siwaye products 320 par 2px | Done |
+| C09 | Stamp deploy | ?v=2 | ?v=3 live | Live 10/10 pages 200 | Done |
 
-Unclear, client se poochna hai:
-- Kuch nahi is round mein. Forms, branding, licence manual steps hain, is round se bahar.
-
-Reviewer check:
-- Har item preview par verify hua: live verify report mein hai
-- Purani value ki poori site search gintee: 0
-- Baseline se unrelated farq: koi nahi, diff sirf poster, stamp, manifest aur ye files
-- Test pass: live 10/10 pages 200, poster 200, trackers 0, reference domain link tags 0
-
-Gintee: Kul 2, Done 2, Partly 0, Not done 0
+Missing data: phone number file mein confirm nahi, purana hata diya, naya invent nahi kiya.
+Jaali change-check.yml workflow scope ki wajah se pending hai.

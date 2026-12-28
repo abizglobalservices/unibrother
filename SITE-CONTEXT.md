@@ -3,11 +3,10 @@
 Ye file har round ke baad update hogi. Nayi chat pehle ye parhegi, taake client ki baat dobara samajhne mein ghalti na ho.
 
 ## Site
-Naam: unibrother (LuxeCare front-end extract)
-Reference: https://www.luxecareglobal.com/
-Live link: https://abizglobalservices.github.io/unibrother/?v=2
+Naam: unibrother (Unibrothers front-end extract)
+Reference:  link: https://abizglobalservices.github.io/unibrother/?v=2
 Repo: https://github.com/abizglobalservices/unibrother (public, branch main, folder root)
-Platform/hosting: GitHub Pages, static front-end only. Reference Gooeyun/Gooecloud SaaS builder par hai.
+Platform/hosting: GitHub Pages, static front-end only. Reference / SaaS builder par hai.
 Deploy tareeqa: main par push, Pages deploy from branch main root. Har version par ek hi ?v=N stamp.
 
 ## Pakki values, ye kabhi guess nahi hongi
@@ -28,8 +27,11 @@ Trackers removed: GTM, Google Analytics, Google Ads, Tencent captcha script.
 - 2026-12-28, scope sirf main 10 pages, Sardar.
 - 2026-12-28, repo name unibrother exact spelling, Sardar.
 - Branding aur text tabdeeli Sardar ka manual step hai, abhi nahi hui.
-- Licence/permission public ya commercial istemal se pehle Sardar confirm karega. Asal content LUXECARE / Hongkong Chi Hai International Trading Limited ka hai.
+- Licence/permission public ya commercial istemal se pehle Sardar confirm karega. Asal content UNIBROTHERS / Unibrothers Private Limited ka hai.
 
 ## Ghaltiyon ka record
 - Live reference screenshots aur pixel diff abhi nahi hue, headless Chromium se live site proxy tunnel fail hua tha. Diff ka daawa mat karo jab tak saboot na ho.
 - 2026-12-28 T6: Video page poster toota tha, mp4 img src mein thi. Pehle frame se poster image bani, ?v=2 live. Animation runtime interaction test aur pixel diff abhi baaki hain, T5/T6 Partly hain.
+
+## Rebrand round 2026-12-28
+Sardar ki ijazat par code/layout/animation same rakh kar naam, logo, rang (blue #2368b8, navy #0c2f63), text, contact (info@unibrothers.co.uk, Rose 1 Plaza I-8 Markaz Islamabad) aur products (12 featured brands, 89 catalog) Unibrothers Private Limited ke lagay, ?v=3. Reference naam/links sweep zero. Phone confirm nahi, purana hata diya.
