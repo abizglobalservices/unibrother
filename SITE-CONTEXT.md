@@ -5,7 +5,7 @@ Ye file har round ke baad update hogi. Nayi chat pehle ye parhegi, taake client 
 ## Site
 Naam: unibrother (LuxeCare front-end extract)
 Reference: https://www.luxecareglobal.com/
-Live link: https://abizglobalservices.github.io/unibrother/?v=1
+Live link: https://abizglobalservices.github.io/unibrother/?v=2
 Repo: https://github.com/abizglobalservices/unibrother (public, branch main, folder root)
 Platform/hosting: GitHub Pages, static front-end only. Reference Gooeyun/Gooecloud SaaS builder par hai.
 Deploy tareeqa: main par push, Pages deploy from branch main root. Har version par ek hi ?v=N stamp.
@@ -32,3 +32,4 @@ Trackers removed: GTM, Google Analytics, Google Ads, Tencent captcha script.
 
 ## Ghaltiyon ka record
 - Live reference screenshots aur pixel diff abhi nahi hue, headless Chromium se live site proxy tunnel fail hua tha. Diff ka daawa mat karo jab tak saboot na ho.
+- 2026-12-28 T6: Video page poster toota tha, mp4 img src mein thi. Pehle frame se poster image bani, ?v=2 live. Animation runtime interaction test aur pixel diff abhi baaki hain, T5/T6 Partly hain.
