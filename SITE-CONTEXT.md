@@ -38,3 +38,6 @@ Sardar ki ijazat par code/layout/animation same rakh kar naam, logo, rang (blue 
 
 ## Optimization round 2026-12-28 ?v=4
 Video AV1 11,254,313 bytes SSIM 0.987 PSNR 43.16dB, h264 fallback stream copy, images 112 optimize q88, duplicate CSS hata, fonts woff2, lazy loading, Products 320 overflow theek. Quality/layout/animation same.
+
+## Colour round 2026-12-30 ?v=5
+Sardar ne Unilever Pakistan jaisi sky blue scheme di: primary #0066CC, sky #20C3EC/#16B0DF/#098FDB, gradient #0969E1, footer navy #133062, back-to-top #004D99, cream #F6F7F0, white. Code/layout/animation/naam/logo/products same, purani scheme hex zero.
